@@ -1,4 +1,4 @@
-![TST](https://talentsource.technology/logo.png)
+<img src="logo.png" alt="TST" width="96" />
 
 # Talent Source Technology
 
